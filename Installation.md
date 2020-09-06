@@ -1,0 +1,13 @@
+### Flapjack client
+
+In addition to having the flapjack public site [flapjack](https://www.flapjack.org), users can install the platform in their own servers or laptop. In order for this to work, you need to install the application in this front-end repository and also the REST API. This instructions cover the installation of the front-end, for installing the API go to [flapjack_api](https://github.com/SynBioUC/flapjack_api/).
+
+#### Install requirements
+* Git
+* docker>=18.09.5 
+* docker-compose>=1.23.2
+
+#### Installation
+* `git clone https://github.com/SynBioUC/flapjack_frontend.git`
+* `cd flapWeb_frontend/`
+* `docker-compose -f docker-compose.dev.yml up --build`
