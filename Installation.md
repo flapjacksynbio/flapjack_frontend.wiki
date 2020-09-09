@@ -9,5 +9,5 @@ In addition to having the flapjack public site [flapjack](https://www.flapjack.o
 
 #### Installation
 * `git clone https://github.com/SynBioUC/flapjack_frontend.git`
-* `cd flapWeb_frontend/`
+* `cd flapjack_frontend/`
 * `docker-compose -f docker-compose.dev.yml up --build`
