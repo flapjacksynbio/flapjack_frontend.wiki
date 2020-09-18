@@ -62,7 +62,7 @@ Next to these parameters we find the section _Actions_, which allows us to see t
 </p>
 
 #### Share
-If you select the Share button the window below will open, here you enter the username of the person you want to share the study with.
+If you select the _Share_ button the window below will open, here you enter the username of the person you want to share the study with.  
 
 <p align="center">
 <kbd>
@@ -82,6 +82,14 @@ If you select the Share button the window below will open, here you enter the us
 </kbd>
 </p>
 
+Once you have pressed the Share button you will get the following message on the top of your screen:
+
+<p align="center">
+<kbd>
+<img width="200" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Browse/Share_success.png">
+</kbd>
+</p>
+
 This window also shows a list of all the people who were given access to this study. If at any point you change your mind and no longer want to share the study with someone, simply select the trash can icon <img width="15" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Browse/Delete_share_icon.png"> next to the username to remove access.
 
 <p align="center">
@@ -95,7 +103,7 @@ By selecting this button, you can make the study public, so that anyone can brow
 This function is independent of the Share function, so if you had a list of people to whom you shared the study before making it public, and then you want to make the study private again, the people previously indicated will maintain access to the study.
 
 #### Delete
-If you no longer want to have your study in our database, you can delete it using this button. Beware, this action is irreversible and does not ask for confirmation (for now).
+If you no longer want to have your study in our database, you can delete it using the _delete_ button from _Actions_. Beware, this action is irreversible and does not ask for confirmation (for now).
 
 ### Assays
 After having the samples, these are measured in an Assay, which corresponds to a pooling of samples with a common parameter, for example, a kinetic plate-reader experiment.
