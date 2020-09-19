@@ -322,6 +322,76 @@ Select the file concerned. Once the file is selected, you will see the image bel
 
 <p align="center">
 <kbd>
-<img width="500" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/file.png">
+<img width="300" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/File.png">
 </kbd>
 </p>
+
+Then select “Next”.
+Now we will be asked for the details of the Assay, we must fill in the fields: Name, Description, and the temperature in degrees Celsius at which the experiment was conducted. All of them are mandatory.
+Remember that we can have several Assays per Study, so we must place a name accordingly. In our example we will call it “Assay 1”, but feel free to provide a more detailed name. Once this is done, press Submit.
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Assay.png">
+</kbd>
+</p>
+
+After the file has been uploaded to the platform, the following window will appear with data to be completed according to our particular file.
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/dna.png">
+</kbd>
+</p>
+
+Here you must match the data that is present on the server and to which you also have access permissions. You can select from a drop-down menu or write directly to use the search function. In case the value is not found you can add it with the button “Create new plasmid” where plasmid stands for the name entered in the Excel file for that plasmid.
+When you are creating a plasmid value, the following pop-up windows will appear. Here you must enter the name you want to assign to it (required) and a SBOL Uri (optional), then press “Create DNA”.
+
+<p align="center">
+<kbd>
+<img width="500" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Create_dna.png">
+</kbd>
+</p>
+
+Then we must enter the details of the chemicals used, following the same steps as above.
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Chemical.png">
+</kbd>
+</p>
+
+In case the chemical is not found, select the “Create new chemical” button, where a pop-up window will appear with fields to be filled in: Name, PubChem ID, and Description, the first and last ones are mandatory.
+
+<p align="center">
+<kbd>
+<img width="500" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Create_chemical.png">
+</kbd>
+</p>
+
+Once this is completed, press “Next” to go to the next section.
+Finally, we filled in the fields for signal in the same way we have been doing it.
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Signal.png">
+</kbd>
+</p>
+
+Again, we have the option to create a new signal if not found, to do this select the button “Create new signal”, where signal is equivalent to the value. Here we must complete the fields: Name, Description, and Color. All are required.
+
+<p align="center">
+<kbd>
+<img width="500" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Create_signal.png">
+</kbd>
+</p>
+
+Once you are sure that the data entered is correct, select “Submit Metadata”.
+
+<p align="center">
+<kbd>
+<img width="300" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Submit_metadata.png">
+</kbd>
+</p>
+
+A loading bar will appear indicating the progress of the upload, and that’s it, the data has been successfully uploaded to FlapJack.
