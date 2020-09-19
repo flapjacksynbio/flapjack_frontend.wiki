@@ -390,7 +390,7 @@ Once you are sure that the data entered is correct, select “Submit Metadata”
 
 <p align="center">
 <kbd>
-<img width="300" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Submit_metadata.png">
+<img width="200" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Submit_metadata.png">
 </kbd>
 </p>
 
