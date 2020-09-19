@@ -98,15 +98,23 @@ This window also shows a list of all the people who were given access to this st
 </kbd>
 </p>
 
+Once you have pressed the trash can icon <img width="15" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Browse/Delete_share_icon.png"> you will get the following message on screen:
+
+<p align="center">
+<kbd>
+<img width="200" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Browse/Share_unshared.png">
+</kbd>
+</p>
+
 #### Make public
 By selecting this button, you can make the study public, so that anyone can browse its content without having to share the study with each person individually.
 This function is independent of the Share function, so if you had a list of people to whom you shared the study before making it public, and then you want to make the study private again, the people previously indicated will maintain access to the study.
 
 #### Delete
-If you no longer want to have your study in our database, you can delete it using the _delete_ button from _Actions_. Beware, this action is irreversible and does not ask for confirmation (for now).
+If you no longer want to have your study in our database, you can delete it using the _Delete_ button from _Actions_. Beware, this action is irreversible and does not ask for confirmation (for now).
 
 ### Assays
-After having the samples, these are measured in an Assay, which corresponds to a pooling of samples with a common parameter, for example, a kinetic plate-reader experiment.
+After having the samples, these are measured in an Assay, which corresponds to a pooling of samples with a common parameter, for example, a kinetic plate reader experiment.
 
 <p align="center">
 <kbd>
@@ -132,16 +140,101 @@ Below you can see our SynBioHub instance where SBOL files are stored for each of
 </kbd>
 </p>
 
-#### Go to view from a selected study and assay
+## View page
+In View, you can add as many tabs as you want to start using out Plot and Analysis capabilities.
 
-### View data
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/View/View_addtab.png">
+</kbd>
+</p>
 
+Also, to view a specific Study, Assay or Vector you can simply select the Data Viewer button under the Actions tab in Browse, this will send you to the Analysis page. In this example we opened the _K1 rep1 Top10_ assay. When the View Page is opened, a new tab is generated, named _Analysis #_, where # is the number of the tab according to when it was generated.
+
+By pressing the pencil icon <img width="15" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/View/Pencil_icon.png"> you can rename the tab to any name you like.
+Each tab is associated to a different search.
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/View/Analysis_tab.png">
+</kbd>
+</p>
+
+Within the View page there are three options: Query, Analysis, and Plot options.
+
+### View page filters and options
 #### Query
+The Query section is subdivided into 6 filters, which are:
 
-#### Plot options
+* _Studies_: This option allows us to select the study or studies on which we want to work.
+* _Assays_: Once the study to work on has been chosen, this field automatically selects the relevant parameters for that study.
+* _Vector_: The vectors used in this study.
+* _Strain_: Detail of the strains.
+* _Media_: Media used.
+* _Signal_: The signals being analyzed.
+
+In this example we are going to select _Reporter behavior_ in the Study filter.
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/View/Analysis_reporter.png">
+</kbd>
+</p>
+
+By selecting this Study, all related Assays (and its components, such as Vector, Strain, Media, and Signal) will be automatically selected. You can check each field to remove filters as you like.
 
 #### Analysis
+Based on the query you have made, you can now select the type of analysis you want to perform to the data:
+* Max expression
+* Mean expression
+* Mean velocity
+* Max Velocity
+* Velocity
+* Expression rate (indirect)
+* Expression rate (direct)
+* Rho
+* Alpha
+* Induction curve
+* Heatmap
+* Kymograph
 
-### Upload
+<p align="center">
+<kbd>
+<img width="400" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/View/Analysis_options.png">
+</kbd>
+</p>
 
-#### Setting BTX Synergy machine's file
+Each of the analysis options come with its own parameters to be filled. Expression rate (indirect) options for example are:
+
+<p align="center">
+<kbd>
+<img width="400" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/View/Expression_rate_options.png">
+</kbd>
+</p>
+
+#### Plot options
+* _Normalize_: The default option is no normalization (None), but you also have options for Temporal Mean, Mean/std, and Min/Max.
+* _Subplots_: When making a plot you can select different subplots according to what best suits your needs. The default option is Signal, but you also have Study, Assay, Vector, Media, Strain, and Supplement.
+* _Lines/Markers_: This refers to the curves you want to be shown in each of the plots. It can also be Signal, Study, Assay, Vector, Media, Strain, and Supplement.
+* _Plot_: It corresponds to the detail you want to have in each of the curves. The default option is Mean +/- std, but you also have Mean and All data points.
+Each filter or option has a Clear button, to clear the settings that have been selected.
+
+## Uploading data
+### Preparing the BTX Synergy machine's file
+FlapJack allows you to upload data obtained directly from a plate reader, after little adjustment.
+First, once the Excel file is obtained from the plate reader, we will get something like the image below, it is necessary to add to this file some sheets with relevant information about the Assay.
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/File/Raw.png">
+</kbd>
+</p>
+
+The first sheet with our data must be renamed to “Data”, because that way FlapJack can identify the data that it contains. This step is crucial, otherwise the file will not be recognized by FlapJack and you will not be able to continue with the upload.
+The first sheet to be added is the “Media”, which will indicate the media used in each well of the plate. As the plate reader follows an arrangement of rows from A to H, and columns from 1 to 12, we will follow this arrangement, reserving the first cell A1 as the title of the sheet. Thus, in cells A2 to A9 we will have the axis of the rows, while from B1 to M1 we will have the axis of the columns, leaving something like the image below:
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/File/Media_sheet1.png">
+</kbd>
+</p>
