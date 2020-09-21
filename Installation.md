@@ -8,6 +8,6 @@ In addition to having the flapjack public site [flapjack](https://www.flapjack.o
 * docker-compose>=1.23.2
 
 #### Installation
-* `git clone https://github.com/SynBioUC/flapjack_frontend.git`
-* `cd flapjack_frontend/`
-* `docker-compose -f docker-compose.dev.yml up --build`
+<pre><code>$ git clone https://github.com/SynBioUC/flapjack_frontend.git
+$ cd flapjack_frontend/
+$ docker-compose -f docker-compose.dev.yml up --build</code></pre>
