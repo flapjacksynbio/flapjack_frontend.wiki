@@ -394,4 +394,18 @@ Once you are sure that the data entered is correct, select “Submit Metadata”
 </kbd>
 </p>
 
-A loading bar will appear indicating the progress of the upload, and that’s it, the data has been successfully uploaded to FlapJack.
+A loading bar will appear indicating the progress of the upload:
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Progress_bar.png">
+</kbd>
+</p>
+
+Once the data has been successfully uploaded to FlapJack, you will be redirected to the Browse page to explore your data:
+
+<p align="center">
+<kbd>
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Upload_browse.png">
+</kbd>
+</p>
