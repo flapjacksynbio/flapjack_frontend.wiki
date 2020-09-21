@@ -2,16 +2,16 @@ This page is intended to show the users how to explore kinetic gene expression d
 
 ### Context effects
 
-Link
+[Context effects](https://github.com/SynBioUC/flapjack_frontend/wiki/Context-effects)
 
 ### dCas9 Inverters
 
-Link
+[dCas9 Inverters](https://github.com/SynBioUC/flapjack_frontend/wiki/dCas9-Inverters)
 
 ### CFPS of CFP YFP variants
 
-Link
+[CFPS of CFP YFP variants](https://github.com/SynBioUC/flapjack_frontend/wiki/CFPS-of-CFP-YFP-variants)
 
 ### Reporter behaviour
 
-Link
+[Reporter behaviour](https://github.com/SynBioUC/flapjack_frontend/wiki/Reporter-behaviour)
