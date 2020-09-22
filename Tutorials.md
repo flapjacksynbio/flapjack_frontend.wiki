@@ -1,8 +1,12 @@
 This page is intended to show the users how to explore kinetic gene expression data using the published studies in this project.
 
-### Context effects
+### Context effects on gene expression levels
 
-[Context effects](https://github.com/SynBioUC/flapjack_frontend/wiki/Context-effects)
+[Context levels](https://github.com/SynBioUC/flapjack_frontend/wiki/Context-effects)
+
+### Context effects on gene expression dynamics
+
+[Context dynamics](https://github.com/SynBioUC/flapjack_frontend/wiki/Context-effects)
 
 ### dCas9 Inverters
 
