@@ -1,4 +1,4 @@
-This page is intended to show the users how to explore kinetic gene expression data using the published studies in this project obtaining some of the paper's figures.
+This page is intended to show the users how to explore kinetic gene expression data using the published studies in this project obtaining some of the paper's figures (REF).
 
 ### Figure 5 - Context effects on gene expression levels
 
