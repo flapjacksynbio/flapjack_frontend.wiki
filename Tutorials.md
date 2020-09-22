@@ -6,7 +6,7 @@ This page is intended to show the users how to explore kinetic gene expression d
 
 ### Context effects on gene expression dynamics
 
-[Context dynamics](https://github.com/SynBioUC/flapjack_frontend/wiki/Context-effects)
+[Context dynamics](https://github.com/SynBioUC/flapjack_frontend/wiki/Context-effects-on-gene-expression-dynamics)
 
 ### dCas9 Inverters
 
