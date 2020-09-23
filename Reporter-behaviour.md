@@ -94,9 +94,9 @@ Repeat the same process as above for pmBeRFP and psfGFP and you will obtain:
 
 <p align="center">
 <kbd>
-<img width="450" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure9/Figure9D_pmBeRFP.png">
+<img width="300" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure9/Figure9D_pmBeRFP.png">
 </kbd>
 <kbd>
-<img width="450" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure9/Figure9D_psfGFP.png">
+<img width="300" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure9/Figure9D_psfGFP.png">
 </kbd>
 </p>
