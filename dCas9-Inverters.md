@@ -21,7 +21,7 @@ Now for **Plot Options** tab select:
 * _Normalize_: "None".
 * _Subplots_: "Signal".
 * _Lines/Markers_: "Vector".
-* _Plot_: "Mean".
+* _Plot_: "All data points".
 
 Hit the plot button and you will obtain the figure:
 
@@ -35,7 +35,7 @@ Hit the plot button and you will obtain the figure:
 Click on the <img width="90" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure7/Add_tab.png"> button and select the following filters for the **Query** tab:
 * _Studies_: "dCas9 Inverters".
 * _Assays_: Leave the default (all studies).
-* _Vector_: "CcaT+TMA2", "CcaT+TMA4", "CcaT+TMA5".
+* _Vector_: "CcaT+TMA5".
 * _Strain_: "Top10".
 * _Media_: "M9-glicerol".
 * _Signal_: "OD", "YFP", "CFP".
@@ -60,6 +60,6 @@ Hit the Plot button and you will obtain the figure:
 
 <p align="center">
 <kbd>
-<img width="500" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure7/Figure7D.png">
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure7/Figure7D_TMA5.png">
 </kbd>
 </p>
