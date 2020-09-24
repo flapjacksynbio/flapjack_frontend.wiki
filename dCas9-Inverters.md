@@ -27,7 +27,7 @@ Hit the plot button and you will obtain the figure:
 
 <p align="center">
 <kbd>
-<img width="500" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure7/Figure7B.png">
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure7/Figure7B.png">
 </kbd>
 </p>
 
