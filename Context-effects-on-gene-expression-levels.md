@@ -83,7 +83,7 @@ Hit Plot and you will obtain the figure:
 For the rest of the plasmids, for the field _Vector_ in **Query** select the plasmids of each figure.
 
 #### YFP
-Same as for RFP, keep the same fields selected in **Query**, **Analysis** and **Plot Options**, just change the _Signal_ for "RFP" and _Vector_ when applies. You will obtain the figures:
+Same as for RFP, keep the same fields selected in **Query**, **Analysis** and **Plot Options**, just change the _Signal_ for "YFP" and _Vector_ when applies. You will obtain the figures:
 
 <p align="center">
 <kbd>
@@ -94,7 +94,7 @@ Same as for RFP, keep the same fields selected in **Query**, **Analysis** and **
 For the rest of the plasmids, for the field _Vector_ in **Query** select the plasmids of each figure.
 
 #### CFP
-As for RFP and YFP, we will obtain the expression rate (indirect) but for all of this study plasmids. For _Vector_ in **Query** select all the plasmids: pBAA, pBCA, pBDA, pBFA, pAAA, pGDA, pGAA, pEDA, pGFA, pEDA, pECA, pEAA, pEFA, pGCA. For _Signal_ select "CFP".
+As for RFP and YFP, we will obtain the expression rate (indirect) but for all of this study plasmids. For _Vector_ in **Query** select all the plasmids: pBAA, pBCA, pBDA, pBFA, pAAA, pGDA, pGAA, pEDA, pGFA, pGEA, pECA, pEAA, pEFA, pGCA. For _Signal_ select "CFP".
 
 Hit Plot and you will obtain the figure:
 
