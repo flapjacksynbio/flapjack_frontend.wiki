@@ -35,15 +35,13 @@ Click on the <img width="90" src="https://github.com/SynBioUC/flapjack_frontend/
 * _Signal_: "Area".
 
 In the **Analysis** tab select:
-* _Analysis_: Expression rate (indirect)
-* _Initial Smoothing_: 13
-* _Final Smoothing_: 13
-* _Std. Devs: 2
-* _Min. Biomass_: 10
+* _Analysis_: Expression rate (direct)
+* _Reporter Degradation (per hour)_: 0
+* _Insignificant Value_: 1e-7
 * _Biomass Signal_: "Area"
 
 Now for **Plot Options** tab select:
-* _Normalize_: "Mean/std".
+* _Normalize_: "None".
 * _Subplots_: "Signal".
 * _Lines/Markers_: "Vector".
 * _Plot_: "Mean".
@@ -56,7 +54,7 @@ Hit the plot button and you will obtain the figure:
 </kbd>
 </p>
 
-## Figure 9D (ADJUST SMOOTHING VALUES)
+## Figure 9D
 #### Expression rate
 
 Here we will obtain the expression rate for all the signals (R, G, B) in each of the plasmids. The **Query**, **Analysis** and **Plot Options** are the same, but tje _Vector_ which will change depending on the plasmid we are performing the expression rates on; pCyOFP, pmBeRFP or psfGFP. We will show the example of pCyOFP.
@@ -94,9 +92,9 @@ Repeat the same process as above for pmBeRFP and psfGFP and you will obtain:
 
 <p align="center">
 <kbd>
-<img width="380" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure9/Figure9D_pmBeRFP.png">
+<img width="360" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure9/Figure9D_pmBeRFP.png">
 </kbd>
 <kbd>
-<img width="380" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure9/Figure9D_psfGFP.png">
+<img width="360" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Tutorials/Figure9/Figure9D_psfGFP.png">
 </kbd>
 </p>
