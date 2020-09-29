@@ -37,11 +37,13 @@ Click on the <img width="90" src="https://github.com/SynBioUC/flapjack_frontend/
 In the **Analysis** tab select:
 * _Analysis_: Expression rate (direct)
 * _Reporter Degradation (per hour)_: 0
-* _Insignificant Value_: 1e-7
+* _Insignificant Value_: 1e-5
+* _Std. Devs_: 2
+* _Min. Biomass_: 0.05
 * _Biomass Signal_: "Area"
 
 Now for **Plot Options** tab select:
-* _Normalize_: "None".
+* _Normalize_: "Mean/std".
 * _Subplots_: "Signal".
 * _Lines/Markers_: "Vector".
 * _Plot_: "Mean".
@@ -67,12 +69,12 @@ Click on the <img width="90" src="https://github.com/SynBioUC/flapjack_frontend/
 * _Signal_: "R", "G", "B".
 
 In the **Analysis** tab select:
-* _Analysis_: Expression rate (indirect)
-* _Initial Smoothing_: 3
-* _Final Smoothing_: 21
-* _Std. Devs: 2
-* _Min. Biomass_: 10
-* _Biomass Signal_: "Area".
+* _Analysis_: Expression rate (direct)
+* _Reporter Degradation (per hour)_: 0
+* _Insignificant Value_: 1e-5
+* _Std. Devs_: 2
+* _Min. Biomass_: 0.05
+* _Biomass Signal_: "Area"
 
 Now for **Plot Options** tab select:
 * _Normalize_: "None".
