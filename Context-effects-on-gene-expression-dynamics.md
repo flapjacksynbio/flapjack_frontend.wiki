@@ -24,9 +24,9 @@ Click on the <img width="90" src="https://github.com/SynBioUC/flapjack_frontend/
 * _Signal_: "OD", "RFP", "YFP", "CFP".
 
 In the **Analysis** tab select:
-* _Analysis_: Expression rate (indirect)
-* _Initial Smoothing_: 11
-* _Final Smoothing_: 11
+* _Analysis_: Expression rate (direct)
+* _Reporter Degradation_: 0
+* _Insignificant Value_: 1e-6
 * _Std. Devs: 2
 * _Min. Biomass_: 0.05
 * _Biomass Signal_: "OD"
