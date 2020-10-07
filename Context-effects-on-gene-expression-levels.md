@@ -64,16 +64,16 @@ Select in **Query**
 * _Vector_: "pBAA", "pBCA", "pBDA", "pBFA".
 * _Signal_: "RFP".
 
-Select in **Analysis** the same values as for Figure 5B:
-* _Analysis_: Expression rate (indirect)
-* _Initial Smoothing_: 11
-* _Final Smoothing_: 11
+Select in **Analysis**:
+* _Analysis_: Expression rate (direct)
+* _Reporter Degradation: 0
+* _Insignificant Value: 1e-6
 * _Std. Devs: 2
 * _Min. Biomass_: 0.05
 * _Biomass Signal_: "OD"
 
 In **Plot Options** select:
-* _Normalize_: "Temporal Mean".
+* _Normalize_: "Mean/std".
 * _Subplots_: "Signal".
 * _Lines/Markers_: "Vector".
 * _Plot_: "Mean".
@@ -100,7 +100,7 @@ Same as for RFP, keep the same fields selected in **Query**, **Analysis** and **
 For the rest of the plasmids, for the field _Vector_ in **Query** select the plasmids of each figure.
 
 #### CFP
-As for RFP and YFP, we will obtain the expression rate (indirect) but for all of this study plasmids. For _Vector_ in **Query** select all the plasmids: pBAA, pBCA, pBDA, pBFA, pAAA, pGDA, pGAA, pEDA, pGFA, pGEA, pECA, pEAA, pEFA, pGCA. For _Signal_ select "CFP".
+As for RFP and YFP, we will obtain the expression rate (direct) but for all of this study plasmids. For _Vector_ in **Query** select all the plasmids: pBAA, pBCA, pBDA, pBFA, pAAA, pGDA, pGAA, pEDA, pGFA, pGEA, pECA, pEAA, pEFA, pGCA. For _Signal_ select "CFP".
 
 Hit Plot and you will obtain the figure:
 
