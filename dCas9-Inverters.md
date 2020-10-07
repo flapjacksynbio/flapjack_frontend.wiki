@@ -43,9 +43,9 @@ Click on the <img width="90" src="https://github.com/SynBioUC/flapjack_frontend/
 For the **Analysis** tab select:
 * _Analysis_: Kymograph
 * _Chemical_: IPTG
-* _Function_: Expression Rate (indirect)
-* _Initial Smoothing_: 11
-* _Final Smoothing_: 11
+* _Function_: Expression Rate (direct)
+* _Reporter Degradation_: 0
+* _Insignificant Value_: 1e-6
 * _Std. Devs: 2
 * _Min. Biomass_: 0.05
 * _Biomass Signal_: OD
