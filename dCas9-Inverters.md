@@ -6,7 +6,7 @@ Click on the <img width="90" src="https://github.com/SynBioUC/flapjack_frontend/
 * _Assays_: Leave the default (all studies).
 * _Vector_: "CcaT+TMA2", "CcaT+TMA4", "CcaT+TMA5".
 * _Strain_: "Top10".
-* _Media_: "M9-glicerol".
+* _Media_: "M9-glycerol".
 * _Signal_: "OD", "YFP", "CFP".
 
 In the **Analysis** tab select:
