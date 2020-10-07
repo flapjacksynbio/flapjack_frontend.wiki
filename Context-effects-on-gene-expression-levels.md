@@ -27,12 +27,18 @@ Hit the plot button and you will obtain the figure:
 #### Expression rate
 Next, keeping the same options for **Query** and **Plot Options**, we want to obtain the Expression rate for the pAAA plasmid (go to Supp Material LINK for more information about the plasmids). In the **Analysis** tab select:
 
-* _Analysis_: Expression rate (indirect)
-* _Initial Smoothing_: 11
-* _Final Smoothing_: 11
+* _Analysis_: Expression rate (direct)
+* _Reporter Degradation: 0
+* _Insignificant Value: 1e-7
 * _Std. Devs: 2
 * _Min. Biomass_: 0.05
 * _Biomass Signal_: "OD"
+
+Now for **Plot Options** tab select:
+* _Normalize_: "Mean/std".
+* _Subplots_: "Vector".
+* _Lines/Markers_: "Signal".
+* _Plot_: "Mean".
 
 Hit the plot button and you will obtain the figure:
 
