@@ -7,7 +7,7 @@ Click on the <img width="90" src="https://github.com/SynBioUC/flapjack_frontend/
 * _Assays_: Leave the default (all studies).
 * _Vector_: "pAAA".
 * _Strain_: "MG1655z1".
-* _Media_: "M9-glucosa".
+* _Media_: "M9-glucose".
 * _Signal_: "OD", "RFP", "YFP", "CFP".
 
 Now for **Plot Options** tab select:
@@ -54,7 +54,7 @@ All through this figure we used the following filters in **Query**:
 * _Studies_: "Context effects".
 * _Assays_: Leave the default (all studies).
 * _Strain_: "MG1655z1".
-* _Media_: "M9-glucosa".
+* _Media_: "M9-glucose".
 
 In order to observe the different effects, we varied _Vector_ and _Signal_, considering the figures self-explanatory for these 2 variables.
 
