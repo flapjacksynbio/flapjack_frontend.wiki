@@ -20,7 +20,7 @@ Click on the <img width="90" src="https://github.com/SynBioUC/flapjack_frontend/
 * _Assays_: Leave the default (all studies).
 * _Vector_: "pAAA", "pAAAF".
 * _Strain_: "MG1655z1".
-* _Media_: "M9-glucosa".
+* _Media_: "M9-glucose".
 * _Signal_: "OD", "RFP", "YFP", "CFP".
 
 In the **Analysis** tab select:
