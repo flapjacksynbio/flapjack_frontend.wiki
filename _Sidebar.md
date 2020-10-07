@@ -1,7 +1,5 @@
 ## [[Home]]
 
-## [[Installation]]
-
 ## [[Getting started]]
 
 ## [[Browse]]
@@ -11,3 +9,4 @@
 ## [[Uploading data]]
 
 ## [[Tutorials]]
+## [[Local installation]]
