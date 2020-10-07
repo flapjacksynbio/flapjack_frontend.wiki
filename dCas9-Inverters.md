@@ -46,7 +46,7 @@ For the **Analysis** tab select:
 * _Function_: Expression Rate (direct)
 * _Reporter Degradation_: 0
 * _Insignificant Value_: 1e-6
-* _Std. Devs: 2
+* _Std. Devs_: 2
 * _Min. Biomass_: 0.05
 * _Biomass Signal_: OD
 
