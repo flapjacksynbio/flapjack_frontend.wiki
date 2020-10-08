@@ -9,4 +9,5 @@
 ## [[Uploading data]]
 
 ## [[Tutorials]]
-## [[Local installation]]
+
+## [[Instalation and deployment]]
