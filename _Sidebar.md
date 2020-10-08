@@ -10,4 +10,4 @@
 
 ## [[Tutorials]]
 
-## [[Instalation and deployment]]
+## [[Installation and deployment]]
