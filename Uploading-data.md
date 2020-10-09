@@ -119,7 +119,7 @@ After the file has been uploaded to the platform, the following window will appe
 
 <p align="center">
 <kbd>
-<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/dna.png">
+<img width="782" src="https://github.com/SynBioUC/flapjack_frontend/blob/gh-pages/Upload/Front/Dna.png">
 </kbd>
 </p>
 
